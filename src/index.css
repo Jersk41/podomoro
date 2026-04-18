@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #1e1e24;
+  --color-surface: #2a2a30;
+  --color-text: #d1d1d1;
+  --color-text-muted: #888888;
+  
+  --color-focus: #a8e6cf;
+  --color-break: #ff8b94;
+  --color-long-break: #a2d5f2;
+  
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-bg text-text font-sans antialiased;
+  }
+}
+
+.frosted-glass {
+  @apply bg-surface/40 backdrop-blur-md border border-white/10;
+}
+
+.timer-text {
+  @apply font-mono font-medium tabular-nums;
+}
