@@ -2,6 +2,9 @@
   "name": "podomoro",
   "private": true,
   "version": "0.0.0",
+  "description": "Aplikasi pomodoro bertema vibe coding: pelacak tujuan prompt, catatan halusinasi AI, pengingat istirahat, dan statistik",
+  "author": "Japar Sidik",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "dev": "vite",

@@ -16,6 +16,7 @@ export const SanityReminders = () => {
 
   // Show a random reminder every time we enter a break or long break
   // For simplicity in this demo, we'll just cycle them or pick based on current minute
+  // eslint-disable-next-line react-hooks/purity -- sengaja bergantung pada waktu saat render
   const reminderIndex = Math.floor(Date.now() / (1000 * 60)) % REMINDERS.length;
   const currentReminder = REMINDERS[reminderIndex];
 
