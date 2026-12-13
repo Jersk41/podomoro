@@ -26,6 +26,7 @@ export const Settings = () => {
 
   // Sync internal state when store changes (e.g. from localstorage load)
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- menyelaraskan state form dengan store
     setDurations({
       focus: focusDuration / 60,
       break: breakDuration / 60,
